@@ -12,7 +12,7 @@ Rather than providing an in-depth guide to every dataset housed at NSIDC, this c
 
 If you are new to NASA or NSIDC data, begin with the **Getting Started** section. Beyond that, the cookbook is divided into three major sections: **NSIDC Data**, **Working with Data**, and **Tutorials / Workshops**. We also include **Appendices** that include a list of video learning resources, a glossary, and how to contribute to the cookbook (if you are so inclined!).
 
-The **NSIDC Data** section introduces the types of data managed by NSIDC, the file formats used to store that data, coordinate reference systems and grids commmonly used with NSIDC data, and NASA terminology for Earth science data. 
+The **NSIDC Data** section introduces the types of data managed by NSIDC, the file formats used to store that data, coordinate reference systems and grids commonly used with NSIDC data, and NASA terminology for Earth science data. 
 
 The **Working with Data** section provides guidance on tools, applications, and workflows for accomplishing common tasks when working with NSIDC data. It is organized into three subsections:
 
