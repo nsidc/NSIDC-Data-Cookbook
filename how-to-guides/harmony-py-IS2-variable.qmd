@@ -22,7 +22,7 @@ Initialize your Harmony client.
 harmony_client = Client()
 ```
 
-Define which data set you'd like to access using the collection concept-id (see [how-to](/how-to-guides/get_concept_ids.qmd) for retrieving collection concept-ids). For this example, we'll use ATLAS/ICESat-2 L3A Along Track Coastal and Nearshore Bathymetry (ATL24 version 003) = C4312123631-NSIDC_CPRD.
+Define which data set you'd like to access using the collection concept-id (see [how-to](/how-to-guides/get_concept-ids.qmd) for retrieving collection concept-ids). For this example, we'll use ATLAS/ICESat-2 L3A Along Track Coastal and Nearshore Bathymetry (ATL24 version 003) = C4312123631-NSIDC_CPRD.
 ```python
 collection = Collection(id='C4312123631-NSIDC_CPRD') 
 ```
