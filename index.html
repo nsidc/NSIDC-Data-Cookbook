@@ -6,7 +6,6 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="NSIDC">
 
 <title>NSIDC Data Cookbook</title>
 <style>
@@ -49,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-b178948f944330bd4eb9863f87895862.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-1043e40a8153e26e423ac78734067ae0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-b178948f944330bd4eb9863f87895862.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f71cfd3b5afab827a9a1e6fb35233da2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7362349a9ed98687b1dae0f6e011db2c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-f71cfd3b5afab827a9a1e6fb35233da2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -518,59 +517,49 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#welcome-to-the-nsidc-data-cookbook" id="toc-welcome-to-the-nsidc-data-cookbook" class="nav-link active" data-scroll-target="#welcome-to-the-nsidc-data-cookbook">Welcome to the NSIDC Data Cookbook!</a></li>
-  <li><a href="#how-to-use-this-cookbook" id="toc-how-to-use-this-cookbook" class="nav-link" data-scroll-target="#how-to-use-this-cookbook">How to use this cookbook</a></li>
   <li><a href="#about-the-nsidc-daac" id="toc-about-the-nsidc-daac" class="nav-link" data-scroll-target="#about-the-nsidc-daac">About the NSIDC DAAC</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">NSIDC Data Cookbook</h1>
+
+
+
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
 </div>
-
-
-
-<div class="quarto-title-meta">
-
-    <div>
-    <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-contents">
-             <p>NSIDC </p>
-          </div>
-  </div>
-    
-  
-    
-  </div>
-  
-
-
-</header>
-
-
-<!-- prettier-ignore -->
-<blockquote class="blockquote">
-<p>[!WARNING] This cookbook is under active development. Major changes to the structure of the book and its content are expected. We are striving to develop content that is well-tested and peer-reviewed, but nothing contained here should be expected to work correctly (or at all!) in this early phase. Many sections contain only an outline of the content. These sections will have content added as the project develops.</p>
-</blockquote>
+<div class="callout-title-container flex-fill">
+Caution
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This cookbook is under active development. We try to indicate pages that are still in development with a “WIP” label, but please be aware that some content may not be fully tested or peer-reviewed. If you find any errors or have suggestions for improvement, please reach out to us by submitting an issue on <a href="https://github.com/nsidc/NSIDC-Data-Cookbook/issues">GitHub</a>.</p>
+</div>
+</div>
 <section id="welcome-to-the-nsidc-data-cookbook" class="level2">
 <h2 class="anchored" data-anchor-id="welcome-to-the-nsidc-data-cookbook">Welcome to the NSIDC Data Cookbook!</h2>
-<p>This Cookbook for National Snow and Ice Data Center Distributed Active Archive Center (<a href="https://nsidc.org/data/data-programs/nsidc-daac">NSIDC DAAC</a>) Data is more Julia Child’s “Mastering the Art of French Cooking” than just a collection of recipes (or data tutorials). The aim is to not only provide easy to follow recipes for working with data but also to provide an understanding of the data managed by NSIDC and the tools available to work with the data. It is not an in-depth guide to the many datasets housed by NSIDC but instead is an introduction to the common types of data, file formats and data structures. The hope is that the cookbook will provide a guide and foundataion to help you <em>master the art of working with cryospheric data</em>.</p>
-</section>
-<section id="how-to-use-this-cookbook" class="level2">
-<h2 class="anchored" data-anchor-id="how-to-use-this-cookbook">How to use this cookbook</h2>
-<p>If you are new to NASA or NSIDC data, begin with the <strong>Getting Started</strong> section. Beyond that, the cookbook is divided into four major sections: <strong>NSIDC Data</strong>, <strong>Working with Data</strong>, <strong>How-To Guides</strong>, and <strong>Tutorials / Workshops</strong>. We also include some <strong>Appendices</strong> that include a best practices guide for Python scripting, some background details on computing, and how to contribute to the cookbook (if you are so inclined!).</p>
-<p>The <strong>NSIDC Data</strong> section is an introduction to the types of data managed by NSIDC, the file formats used to store that data, coordinate reference systems and grids comon to NSIDC data, and a guide to NASA terminology for Earth science data. There is also an introduction to some “quirky” datasets that do not fit more common simple data structures or are just a little more difficult to work with.</p>
-<p>The <strong>Working with Data</strong> section is a guide to the tools and applications for accomplishing common steps in scientific workflows: finding and accessing data, wrangling data, and visualizing data. Wrangling data covers subsetting, reformatting, reprojecting and resampling data in preparation for analysis.</p>
-<p>The <strong>How-To Guides</strong> section is a list of recipes to acheive common tasks. It is intended a list of solutions to common scientific programming tasks.</p>
-<p>Lastly, the <strong>Tutorials / Workshops</strong> section serves to highlight content that was developed for past events or specific use cases.</p>
+<p>This Cookbook for National Snow and Ice Data Center Distributed Active Archive Center (<a href="https://nsidc.org/data/data-programs/nsidc-daac">NSIDC DAAC</a>) data is intended to be more like Julia Child’s <em>Mastering the Art of French Cooking</em> than a simple collection of recipes (or data tutorials). Our goal is not only to provide easy-to-follow recipes for working with data, but also to build an understanding of the data managed by NSIDC and the tools available to work with it.</p>
+<p>Rather than providing an in-depth guide to every dataset housed at NSIDC, this cookbook introduces common data types, file formats, and data structures. We hope it will provide the guidance and foundation you need to <em>master the art of working with cryospheric data</em>. If you are new to NASA or NSIDC data, begin with the <strong>Getting Started</strong> section. Beyond that, the cookbook is divided into three major sections:</p>
+<ol type="1">
+<li><p><strong>NSIDC Data</strong> - This section introduces the types of data managed by NSIDC, the file formats used to store that data, coordinate reference systems and grids commonly used with NSIDC data, and NASA terminology for Earth science data.</p></li>
+<li><p><strong>Working with Data</strong> - This section provides guidance on tools, applications, and workflows for accomplishing common tasks when working with NSIDC data. It is organized into three subsections:</p>
+<ul>
+<li><p><em>Finding and Accessing Data:</em> How-to guides for discovering and accessing NSIDC data.</p></li>
+<li><p><em>Wrangling Data:</em> How-to guides for manipulating data, including subsetting, reformatting, reprojecting, and resampling in preparation for analysis.</p></li>
+<li><p><em>Visualizing Data:</em> How-to guides for creating plots and visualizing data.</p></li>
+</ul></li>
+<li><p><strong>Tutorials / Workshops</strong> section provides step-by-step workflows for working with NSIDC data. These tutorials are designed to be self-contained and can serve as starting points for your own analyses. Some tutorials were developed for specific workshops and are preserved in their original form for past participants to reference, while others are designed for self-paced learning and are updated over time.</p></li>
+</ol>
+<p>We also include <strong>Appendices</strong> that include a list of video learning resources, a glossary, and how to contribute to the cookbook (if you are so inclined!).</p>
 </section>
 <section id="about-the-nsidc-daac" class="level2">
 <h2 class="anchored" data-anchor-id="about-the-nsidc-daac">About the NSIDC DAAC</h2>
-<p>NSIDC has managed the NASA National Snow and Ice Data Center Distributed Active Archive Center (NSIDC DAAC) since 1993, archiving and distributing cryospheric and related geophysical data from NASA Earth-observing satellite missions, airborne campaigns and field observations. The NSIDC DAAC provides hundreds of free and open-access NASA Earth science data sets, detailed data documentation, data tools, resources and tutorials, as well as robust data user support services. These data can be used to study topics relating to snow cover, sea ice, ice sheets, ice shelves, glaciers, frozen ground, soil moisture, climate interactions, and more!</p>
+<p>NSIDC has managed the NASA National Snow and Ice Data Center Distributed Active Archive Center (NSIDC DAAC) since 1993, archiving and distributing cryospheric and related geophysical data from NASA Earth-observing satellite missions, airborne campaigns and field observations. The NSIDC DAAC provides hundreds of free and open-access NASA Earth science data sets, detailed data documentation, data tools, resources and tutorials, as well as robust data user support services. These data support research on topics relating to snow cover, sea ice, ice sheets, ice shelves, glaciers, frozen ground, soil moisture, climate interactions, and more!</p>
 
 
 </section>
