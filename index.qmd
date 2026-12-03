@@ -4,7 +4,7 @@ This cookbook is under active development. We try to indicate pages that are sti
 
 ## Welcome to the NSIDC Data Cookbook! 
 
-This Cookbook for National Snow and Ice Data Center Distributed Active Archive Center ([NSIDC DAAC](https://nsidc.org/data/data-programs/nsidc-daac)) data is intended to be more like Julia Child's Mastering the Art of French Cooking than a simple collection of recipes (or data tutorials). Our goal is not only to provide easy-to-follow recipes for working with data, but also to build an understanding of the data managed by NSIDC and the tools available to work with it.
+This Cookbook for National Snow and Ice Data Center Distributed Active Archive Center ([NSIDC DAAC](https://nsidc.org/data/data-programs/nsidc-daac)) data is intended to be more like Julia Child's *Mastering the Art of French Cooking* than a simple collection of recipes (or data tutorials). Our goal is not only to provide easy-to-follow recipes for working with data, but also to build an understanding of the data managed by NSIDC and the tools available to work with it.
 
 Rather than providing an in-depth guide to every dataset housed at NSIDC, this cookbook introduces common data types, file formats, and data structures. We hope it will provide the guidance and foundation you need to *master the art of working with cryospheric data*.
 
