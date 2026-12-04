@@ -17,12 +17,12 @@ from harmony import BBox, Client, Collection, Request
 import datetime as dt
 ```
 
-Initialize your Harmony client.
+Initialize your Harmony client. Note that this step requires an Earthdata login and assumes you have a netrc file set up.
 ```python 
 harmony_client = Client()
 ```
 
-Define which data set you'd like to access using the collection concept-id (see [how-to](/how-to-guides/get_concept-ids.qmd) for retrieving collection concept-ids). For this example, we'll use [ATLAS/ICESat-2 L3A Along Track Coastal and Nearshore Bathymetry (ATL24 version 003)](https://doi.org/10.5067/ATLAS/ATL24.003) = C4312123631-NSIDC_CPRD.
+Define which data set you'd like to access using the collection concept-id (see [how-to](/how-to-guides/get_concept-ids.qmd) for retrieving collection concept-ids). For this example, we'll use ATLAS/ICESat-2 L3A Along Track Coastal and Nearshore Bathymetry ([ATL24 Version 3](https://doi.org/10.5067/ATLAS/ATL24.003)) = C4312123631-NSIDC_CPRD.
 ```python
 collection = Collection(id='C4312123631-NSIDC_CPRD') 
 ```
@@ -35,7 +35,7 @@ Define your temporal range.
 ```python
 temporal = {'start': dt.datetime(2018, 12, 28),'stop': dt.datetime(2018, 12, 29)}
 ```
-Define your variables of interest.  We'll retrieve the orthometric height of the photon (ortho_h), the photon classification (class_ph), and the classification confidence (confidence).  We specify the variable paths within the hdf5 file.
+Define your variables of interest.  We'll retrieve the orthometric height of the photon (ortho_h), the photon classification (class_ph), and the classification confidence (confidence).  We specify the variable paths within the hdf5 file, with gt2l representing one of the six beam groups in the data.
 ```python
 variables = ['gt2l/ortho_h','gt2l/class_ph','gt2l/confidence']
 ```
@@ -107,7 +107,7 @@ job_summary
  'outputDataSize': '17.47 MiB',
  'dataSizePercentChange': '96.44% reduction'}
 
-Notice the last three items in the json response.  The original data volume was 490.53 MiB and the subsetted data is 17.47 MiB.
+Notice the last three items in the json response.  The original data volume was 490.53 MiB and the subsetted data is 17.47 MiB. This reduction in size is due to requesting a minimal number of variables, as well as spatial/temporal subsetting.
 
 Download the results to your local directory
 ```python
