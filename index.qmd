@@ -2,6 +2,14 @@
 This cookbook is under active development. We try to indicate pages that are still in development with a "WIP" label, but please be aware that some content may not be fully tested or peer-reviewed. If you find any errors or have suggestions for improvement, please reach out to us by submitting an issue on [GitHub](https://github.com/nsidc/NSIDC-Data-Cookbook/issues).
 :::
 
+### What's New
+
+| Date | Type | Title |
+|------|------|-------|
+| Dec 4, 2026 | How-To Guide | [How to use harmony-py to subset ICESat-2 along-track data by variable](https://nsidc.github.io/NSIDC-Data-Cookbook/how-to-guides/harmony-py-IS2-variable.html) |
+| Sep 11, 2026 | Tutorial | [Subsetting NSIDC Data in the Cloud and Exporting to Your Local Machine](https://nsidc.github.io/NSIDC-Data-Cookbook/tutorials/HMA_subsetting_cloud_workflow.html) |
+| Apr 8, 2026 | Resource | [How to use DOI to designate my data set of interest for an `earthaccess.search_data()` query](how-to-guides/get_dataset_doi.qmd) |
+
 ## Welcome to the NSIDC Data Cookbook! 
 
 This Cookbook for National Snow and Ice Data Center Distributed Active Archive Center ([NSIDC DAAC](https://nsidc.org/data/data-programs/nsidc-daac)) data is intended to be more like Julia Child's *Mastering the Art of French Cooking* than a simple collection of recipes (or data tutorials). Our goal is not only to provide easy-to-follow recipes for working with data, but also to build an understanding of the data managed by NSIDC and the tools available to work with it.
