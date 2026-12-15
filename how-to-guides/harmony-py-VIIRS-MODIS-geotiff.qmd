@@ -1,0 +1,87 @@
+---
+title: "How to use harmony-py to reformat VIIRS (and MODIS) data to GeoTIFF"
+author: NSIDC Data Use and Education team
+date: last-modified
+execute:
+  freeze: auto
+---
+
+## Problem
+How can I use NASA Harmony services via the harmony-py Python library to reformat VIIRS (and MODIS) data to GeoTIFF?
+
+
+## Solution
+
+
+```python
+from harmony import BBox, Client, Collection, Request
+import datetime as dt
+```
+
+Initialize your Harmony client
+```python 
+harmony_client = Client()
+```
+Define which data set you'd like to access using the collection concept-id (see [how-to](/how-to-guides/get_concept_ids.qmd) for retrieving collection concept-ids). For this example, we'll use VIIRS/JPSS1 CGF Snow Cover Daily L3 Global 375m SIN Grid, Version 2 (VJ110A1F), C3173454072-NSIDC_CPRD.
+```python
+collection = Collection(id='C3173454072-NSIDC_CPRD') 
+```
+
+Define your spatial bounds (min_lon, min_lat, max_lon, max_lat). The example below is over the Sierra Nevada in the United States.  Spatial subsetting is not available for this data set, but the spatial bounds will be used to filter to granules of interest. 
+```python
+bbox = BBox(-119.9,37.5,-119.0,38.3)
+```
+Define your temporal range (passed as a dictionary with "start" and "stop" keys, and dates supplied as datetime objects). Temporal subsetting is not available for this data set, but the temporal range will be used to filter to granules of interest. The example below spans two days in February 2025.
+```python
+temporal = {'start': dt.datetime(2025,2,15),'stop': dt.datetime(2025,2,16)}
+```
+
+Define the output file format. GeoTIFF is the only choice for reformatting VJ110A1F.
+```python
+format='image/tiff'
+```
+
+Build the request
+```python
+request = Request(
+    collection = collection,
+    spatial = bbox,
+    temporal = temporal,
+    format = format
+)
+```
+Submit the request. This returns a Harmony job ID that can be used to check on progress.
+```python
+job_id = harmony_client.submit(request)
+job_id
+```
+'abc20650-4239-434a-9fff-b54c160f38bf'
+
+Check on Harmony job progress
+```python
+harmony_client.wait_for_processing(job_id, show_progress=True)
+```
+ [ Processing: 100% ] |###################################################| [|]
+
+To view the url(s) for your staged files
+```python
+url = list(harmony_client.result_urls(job_id))
+url
+```
+
+urls will appear here - services not enabled in Prod yet.
+
+Download the results to your local directory.
+```python
+futures = harmony_client.download_all(job_id, directory=".")
+filelist = [f.result() for f in futures]  # get filepaths
+```
+
+
+
+
+## Discussion
+NASA Harmony is comprised of cloud-based services that allow you to customize many NASA data sets, providing the ability to subset, reproject and reformat files. Not all transformation services are available for all datasets.
+[Table](url here when published to Earthdata) of Harmony services available for select VIIRS and MODIS data sets.
+
+A longer form tutorial demonstrating NASA Harmony and the harmony-py Python library can be found [here](https://nasa-openscapes.github.io/earthdata-cloud-cookbook/tutorials/Harmony.html).
