@@ -18,7 +18,8 @@ from harmony import BBox, Client, Collection, Request
 import datetime as dt
 ```
 
-Initialize your Harmony client
+Initialize your Harmony client. Note that this step requires an Earthdata login and assumes you have a netrc file set up.   
+
 ```python 
 harmony_client = Client()
 ```

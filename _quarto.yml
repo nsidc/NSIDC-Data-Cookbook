@@ -69,8 +69,10 @@ website:
                 href: how-to-guides/harmony-py-IS2.qmd
               - text: "Subset ICESat-2 data by variable using harmony-py"
                 href: how-to-guides/harmony-py-IS2-variable.qmd
-              - text: "Reformat data using harmony-py"
+              - text: "Subset and Reformat SMAP data using harmony-py"
                 href: how-to-guides/harmony-py-SMAP.qmd
+              - text: "Reformat VIIRS to GeoTIFF data using harmony-py"
+                href: how-to-guides/harmony-py-VIIRS-MODIS-geotiff.qmd
               - text: "Get the bounding box of a NetCDF file"
                 href: how-to-guides/netcdf_cf.qmd
               - text: "Get the latitude and longitudes for grid cells"
